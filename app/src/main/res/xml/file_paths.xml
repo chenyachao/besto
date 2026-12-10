@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="dish_photos" path="dish_photos/" />
+    <!-- 分享时临时生成的菜谱卡片，放在缓存目录 -->
+    <cache-path name="share_card" path="share/" />
+</paths>

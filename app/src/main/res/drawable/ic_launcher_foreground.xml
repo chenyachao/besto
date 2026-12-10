@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 两根筷子：角度一致，收在自适应图标的安全区内 -->
+    <path
+        android:fillColor="#FFE7C2"
+        android:pathData="M56.5,25 L60,21.5 L78.5,40 L75,43.5 Z" />
+    <path
+        android:fillColor="#FFD09A"
+        android:pathData="M64,26.5 L67.5,23 L84,39.5 L80.5,43 Z" />
+
+    <!-- 碗沿 -->
+    <path
+        android:fillColor="#FFEFE7"
+        android:pathData="M24,49 h60 a4,4 0 0 1 0,8 h-60 a4,4 0 0 1 0,-8 z" />
+
+    <!-- 碗身 -->
+    <path
+        android:fillColor="#FFFDFB"
+        android:pathData="M28,57 h52 c0,16.5 -11.5,26.5 -26,26.5 c-14.5,0 -26,-10 -26,-26.5 z" />
+
+    <!-- 碗底阴影，避免碗底糊成一片 -->
+    <path
+        android:fillColor="#14000000"
+        android:pathData="M40,73 h28 c-3,7 -7.5,10.5 -14,10.5 c-6.5,0 -11,-3.5 -14,-10.5 z" />
+</vector>

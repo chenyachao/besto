@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 状态栏底色，配合深色图标，避免白底白字看不清 -->
+    <color name="status_bar_bg">#FFE7DA</color>
+    <!-- 页面与启动窗口底色 -->
+    <color name="app_background">#FFF8F5</color>
+</resources>

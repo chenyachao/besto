@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+.kotlin/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio 生成，绑定本机 JDK 版本，不随仓库分发
+gradle/gradle-daemon-jvm.properties
+
+# 本地环境与 IDE
+local.properties
+.idea/
+*.iml
+captures/
+.DS_Store
+Thumbs.db
+
+# 构建产物
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# 签名文件
+*.jks
+*.keystore
+
+# 日志与临时文件
+*.log
+*.hprof
+.externalNativeBuild/
+.cxx/
